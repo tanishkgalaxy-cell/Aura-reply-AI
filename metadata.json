@@ -1,0 +1,6 @@
+{
+  "name": "AuraReply AI",
+  "description": "AI Chat Auto-Reply Assistant powered by Android Notification Listener and Gemini API for WhatsApp, Instagram, and Telegram.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

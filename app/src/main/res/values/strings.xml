@@ -1,0 +1,122 @@
+<resources>
+    <string name="app_name">AuraReply AI</string>
+    <string name="app_subtitle">Smart Chat Auto-Reply</string>
+    <string name="notification_service_label">AuraReply AI Listener</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_ai_brain">AI Brain</string>
+    <string name="nav_logs_api">Logs &amp; API</string>
+
+    <!-- Theme Toggle -->
+    <string name="cd_theme_toggle">Switch color theme</string>
+    <string name="cd_app_logo">AuraReply AI logo</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+
+    <!-- Home Tab -->
+    <string name="status_active_title">AI Assistant Active</string>
+    <string name="status_paused_title">Paused</string>
+    <string name="status_active_subtitle">Monitoring enabled chat apps and replying naturally</string>
+    <string name="status_paused_subtitle">Turn on the switch to auto-reply to incoming chats</string>
+    <string name="cd_master_switch">Toggle AI Auto-Reply Assistant</string>
+
+    <!-- Permission Banner -->
+    <string name="permission_required_title">Notification Access Required</string>
+    <string name="permission_required_desc">Allow AuraReply AI to read incoming chat notifications and send inline replies automatically.</string>
+    <string name="permission_enable_cta">Enable Notification Access</string>
+    <string name="permission_granted_pill">Permission Granted</string>
+
+    <!-- Quick Stats -->
+    <string name="stat_replies_today">Replies Sent Today</string>
+    <string name="stat_active_rules">Active Rules</string>
+
+    <!-- Target Apps -->
+    <string name="section_target_apps">Target Messaging Apps</string>
+    <string name="section_target_apps_desc">Choose which apps AuraReply AI can respond to</string>
+    <string name="app_whatsapp">WhatsApp</string>
+    <string name="app_whatsapp_business">WhatsApp Business</string>
+    <string name="app_instagram">Instagram</string>
+    <string name="app_telegram">Telegram</string>
+
+    <!-- Safety & Behavior -->
+    <string name="section_safety_controls">Safety &amp; Behavior</string>
+    <string name="ignore_groups_title">Ignore Group Chats</string>
+    <string name="ignore_groups_desc">Skip multi-person groups and only reply to 1-on-1 messages</string>
+    <string name="reply_delay_title">Natural Reply Delay</string>
+    <string name="reply_delay_desc">Wait briefly before replying so messages feel human</string>
+    <string name="reply_delay_seconds_fmt">%1$ds</string>
+
+    <!-- AI Brain Tab -->
+    <string name="section_base_persona">Base Persona</string>
+    <string name="section_base_persona_desc">Define your tone, style, and language for every reply</string>
+    <string name="persona_presets_label">Quick Presets</string>
+    <string name="persona_prompt_label">Main System Prompt</string>
+    <string name="persona_prompt_placeholder">Describe how AuraReply AI should sound when replying for you…</string>
+    <string name="persona_saved_badge">Saved</string>
+    <string name="save_persona_cta">Save Persona</string>
+
+    <!-- Contact Rules -->
+    <string name="section_contact_rules">Special Contact Rules</string>
+    <string name="section_contact_rules_desc">Override instructions for specific people by name</string>
+    <string name="add_rule_cta">Add Rule</string>
+    <string name="edit_rule_title">Edit Contact Rule</string>
+    <string name="new_rule_title">New Contact Rule</string>
+    <string name="contact_name_label">Contact Name</string>
+    <string name="contact_name_hint">e.g. Mom, Rahul, Boss</string>
+    <string name="contact_instructions_label">Reply Instructions</string>
+    <string name="contact_instructions_hint">e.g. Reply warmly in Hindi and tell her I will call back soon.</string>
+    <string name="save_rule_cta">Save Rule</string>
+    <string name="cancel_cta">Cancel</string>
+    <string name="cd_edit_rule">Edit rule</string>
+    <string name="cd_delete_rule">Delete rule</string>
+    <string name="empty_rules_title">No special contact rules yet</string>
+    <string name="empty_rules_desc">Add tailored instructions for family, friends, or key clients.</string>
+    <string name="rule_validation_error">Please enter both a contact name and reply instructions.</string>
+
+    <!-- Logs & API Tab -->
+    <string name="section_gemini_setup">Gemini API Setup</string>
+    <string name="section_gemini_setup_desc">Connect your personal Gemini API key directly from this device</string>
+    <string name="api_key_label">Gemini API Key</string>
+    <string name="api_key_hint">AIzaSy…</string>
+    <string name="model_name_label">Model Name</string>
+    <string name="model_name_hint">gemini-2.5-flash</string>
+    <string name="save_api_cta">Save</string>
+    <string name="test_api_cta">Test API Connection</string>
+    <string name="testing_api_label">Testing…</string>
+    <string name="api_saved_hint">API configuration saved locally</string>
+    <string name="cd_toggle_api_key_visibility">Toggle API key visibility</string>
+
+    <!-- Reply Simulator -->
+    <string name="section_simulator">Interactive Reply Simulator</string>
+    <string name="section_simulator_desc">Preview persona &amp; contact rules with a live Gemini test</string>
+    <string name="sim_sender_label">Sender Name</string>
+    <string name="sim_sender_hint">e.g. Mom or Alex</string>
+    <string name="sim_message_label">Incoming Message</string>
+    <string name="sim_message_hint">e.g. Kya kar rahe ho? Free ho abhi?</string>
+    <string name="sim_run_cta">Simulate Reply</string>
+    <string name="sim_running_label">Generating…</string>
+    <string name="sim_log_toggle">Save simulated reply to activity log</string>
+    <string name="sim_matched_rule_fmt">Matched Rule: %1$s</string>
+    <string name="sim_base_persona_only">Using Base Persona</string>
+    <string name="sim_preview_label">AI Reply Preview</string>
+
+    <!-- Recent Logs -->
+    <string name="section_recent_logs">Recent Auto-Replies</string>
+    <string name="clear_logs_cta">Clear Logs</string>
+    <string name="clear_logs_dialog_title">Clear Auto-Reply History?</string>
+    <string name="clear_logs_dialog_body">This will permanently remove all saved auto-reply entries from this device.</string>
+    <string name="clear_logs_confirm">Clear All</string>
+    <string name="search_logs_hint">Search sender or message…</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="filter_all">All</string>
+    <string name="filter_simulated">Simulated</string>
+    <string name="log_incoming_label">Incoming</string>
+    <string name="log_ai_reply_label">AuraReply AI</string>
+    <string name="log_simulated_badge">Simulated</string>
+    <string name="empty_logs_title">No auto-replies logged yet</string>
+    <string name="empty_logs_desc">Sent auto-replies and simulated tests will appear here automatically.</string>
+    <string name="empty_search_logs_title">No matching replies</string>
+    <string name="empty_search_logs_desc">Try a different search term or app filter.</string>
+</resources>
